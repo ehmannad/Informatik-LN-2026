@@ -16,5 +16,5 @@ Struktur: 4 Schritte der Datenanalyse
 4. Darstellung und Interpretation
 
 Dateien: 
-[analyse_data.ipynb] (analyse_data.ipynb)
-[alcohol-consumption-per-capita-men-woman.csv] (https://ourworldindata.org/)
+analyse_data.ipynb (analyse_data.ipynb)
+alcohol-consumption-per-capita-men-woman.csv (https://ourworldindata.org/)
